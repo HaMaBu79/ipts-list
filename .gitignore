@@ -1,15 +1,1 @@
-
-*.bak
-# Bao cao chay (sinh moi moi lan)
-# File tam / ban sao - KHONG push
-last_report.json
-# Phien dang nhap TV360 - KHONG push (co token!)
-pin_overrides.json
-__pycache__/
-*.py[cod]
-# Python
-_source.m3u8
-*.tmp
-.tv360_session/
-tv360_session.json
-tv360_session.json.tmp
+*.bak_sports
